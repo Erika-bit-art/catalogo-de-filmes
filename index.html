@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Filmes</title>   
+    
+    <link rel="stylesheet" href="style.css">
+
+
+
+
+</head>
+<body>
+    <header>
+        
+        <h1>Catálogo de Filmes</h1>
+
+        
+        <div class="container-chaveAPI">
+            <input type="password" id="chaveAPI" placeholder="Insira sua chave...">
+        
+        </div>
+
+
+
+
+
+        <div class="busca">
+            <input type="text" id="barraBusca" placeholder="Digite o nome do filme...">
+            <button id="btnBusca">Buscar</button>
+        </div>
+
+
+
+
+
+        <div class="filtro">
+            <select id="ordenacao">
+                <option value=" " disabled selected>Ordernar por...</option>
+                <option value="anoRecente">Mais recentes</option>
+                <option value="anoAntigo">Mais antigos</option>
+                <option value="titulo">Título (A-Z)</option>
+            </select>
+
+
+            <select id="tipo">
+                <option value="">Todos os tipos</option>
+                <option value="movie">Filmes</option>
+                <option value="series">Séries</option>
+                <option value="game">Jogos</option>
+            </select>
+
+        </div>
+
+
+        
+    </header>
+
+
+    <main>
+        <div id="estatisticas" class="container-estatisticas" >
+        </div>
+        
+        <div id="catalogo" class="container-catalogo"> 
+
+        </div>
+    </main>
+
+
+
+    <div id="detalhes" class="container-overlay">
+        
+        <div class="container-modal">
+           
+            <button id="btnFechar">Fechar</button>
+            <img id="modalPoster" src="" alt="poster">
+
+            <div id="conteudo-modal"> 
+                <h2 id="tituloModal"> Mais detalhes</h2>
+                <p><strong>Elenco: </strong> <span id="modalElenco"></span></p>
+                <p><strong>Gênero: </strong> <span id="modalGenero"></span></p>
+                <p><strong>Nota IMDb: </strong> <span id="modalNota"></span></p>
+                <p><strong>Direção: </strong> <span id="modalDirecao"></span></p>
+                <p><strong>Sinopse: </strong> <span id="modalSinopse"></span></p>
+                <p><strong>Duração: </strong> <span id="modalDuracao"></span></p>
+
+
+            </div>
+        
+        </div>
+
+
+    </div>
+
+
+
+
+
+    <script src="script.js"> </script>
+    
+</body>
+</html>
